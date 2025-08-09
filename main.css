@@ -1,0 +1,46 @@
+body{
+    background: #25D366;
+    color: white;
+    font-family: sans-serif;
+    overflow: hidden;
+    
+}
+#mainpage{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: #25D366;
+    color: white;
+}
+.bottom-content{
+    padding-top: 100px;
+}
+#mainpage > h1{
+    font-weight: bold;
+    font-size: 40px;
+    
+}
+#mainpage a{
+text-decoration: none;
+color: white;
+}
+@media screen and (max-width:600px) {
+
+.bottom-content{
+    padding-top: 100px;
+}
+#mainpage > h1{
+    font-weight: bold;
+    font-size: 20px;
+}
+#mainpage img{
+    width: 110px;
+    height: 110px;
+}
+h2{
+    font-size: small;
+}
+}
+
